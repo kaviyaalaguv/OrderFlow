@@ -190,3 +190,4 @@ All demonstration records are fictional.
 **Kaviya Alagu V**
 
 [GitHub Profile](https://github.com/kaviyaalaguv)
+Built as a practical demonstration of integrated business operations and full-stack software development.
