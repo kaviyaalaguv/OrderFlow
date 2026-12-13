@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OrderFlow | {% block title %}{% endblock %}</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static',filename='style.css') }}"
+    />
+    <script defer src="{{ url_for('static',filename='script.js') }}"></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand">◈ OrderFlow<small>OPERATIONS WORKSPACE</small></div>
+      <nav>
+        {% for path,label in
+        [('/','Overview'),('/products','Inventory'),('/customers','Customers'),('/orders','Orders')]
+        %}<a
+          href="{{path}}"
+          class="{{'active' if request.path == path else ''}}"
+          >{{label}}</a
+        >{% endfor %}
+      </nav>
+      <div class="foot">
+        Portfolio demonstration<br />Use fictional data only
+      </div>
+    </aside>
+    <main>
+      <header>
+        <span>WORKSPACE / OPERATIONS</span
+        ><span class="tag">{{ "Read-only public demo" if read_only else "Demo workspace" }}</span>
+      </header>
+      <div id="notice" role="status" hidden></div>
+      {% block content %}{% endblock %}
+      <footer>OrderFlow · Business order management</footer>
+    </main>
+  </body>
+</html>

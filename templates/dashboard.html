@@ -1,0 +1,18 @@
+{% extends 'base.html' %}{% block title %}Overview{% endblock %}{% block content
+%}
+<h1>Operations overview</h1>
+<p class="sub">Monitor business activity and inventory health.</p>
+<section class="metrics" id="metrics" data-page="dashboard"></section>
+<div class="analytics-grid">
+<section class="panel"><h2>Completed sales trend</h2><p class="muted">Grouped by order creation date · UTC</p><div id="trend"></div></section>
+<section class="panel"><h2>Order distribution</h2><div id="distribution"></div></section>
+</div>
+<section class="panel"><h2>Inventory watchlist</h2><p class="muted">Products with fewer than 10 units available</p><div id="watchlist"></div></section>
+<section class="panel">
+  <div class="heading">
+    <h2>Recent orders</h2>
+    <a class="button" href="/orders">Manage orders →</a>
+  </div>
+  <div id="table"></div>
+</section>
+{% endblock %}

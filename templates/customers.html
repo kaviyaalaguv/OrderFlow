@@ -1,0 +1,25 @@
+{% extends 'base.html' %}{% block title %}Customers{% endblock %}{% block
+content %}
+<h1>Customers</h1>
+<p class="sub">Maintain a central directory of customer records.</p>
+<section class="panel">
+  <h2>Add customer</h2>
+  <form id="entry" data-page="customers">
+    <label>Customer name<input name="name" required maxlength="120" /></label
+    ><label>Email address<input name="email" type="email" required /></label
+    ><label>Phone (optional)<input name="phone" type="tel" /></label
+    ><button>Add customer</button>
+  </form>
+</section>
+<section class="panel">
+  <div class="heading">
+    <h2>Customer directory</h2>
+    <input
+      id="search"
+      placeholder="Search customers"
+      aria-label="Search customers"
+    />
+  </div>
+  <div id="table"></div>
+</section>
+{% endblock %}

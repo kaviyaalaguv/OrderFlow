@@ -1,0 +1,32 @@
+{% extends 'base.html' %}{% block title %}Orders{% endblock %}{% block content
+%}
+<h1>Order management</h1>
+<p class="sub">Create orders and track their fulfilment lifecycle.</p>
+<section class="panel">
+  <h2>Create order</h2>
+  <form id="entry" data-page="orders">
+    <label>Customer<select name="customer_id" required></select></label
+    ><label>Product<select name="product_id" required></select></label
+    ><label
+      >Quantity<input
+        name="quantity"
+        type="number"
+        min="1"
+        step="1"
+        value="1"
+        required
+    /></label>
+    <div class="total">
+      Estimated total <strong id="estimate">$0.00</strong>
+    </div>
+    <button>Create order</button>
+  </form>
+</section>
+<section class="panel">
+  <div class="heading">
+    <h2>Order history</h2>
+    <input id="search" placeholder="Search orders" aria-label="Search orders" />
+  </div>
+  <div id="table"></div>
+</section>
+{% endblock %}
