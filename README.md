@@ -1,6 +1,8 @@
 
 # OrderFlow | Business Operations Platform
 
+[![OrderFlow CI](https://github.com/kaviyaalaguv/OrderFlow/actions/workflows/tests.yml/badge.svg)](https://github.com/kaviyaalaguv/OrderFlow/actions/workflows/tests.yml)
+
 A full-stack business operations application designed to streamline customer management, inventory tracking, order fulfilment and sales analytics within a centralized workspace.
 
 ## Live Demonstration
