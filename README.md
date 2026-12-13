@@ -29,3 +29,24 @@ GET /api/dashboard, /api/analytics, /api/products, /api/customers, /api/orders. 
 
 ## Timestamp note
 New records and newly seeded records use UTC. Older demo databases may contain seed timestamps generated in local time; use a fresh database for a consistent demo.
+
+## Live Demonstration
+
+[Launch OrderFlow](https://orderflow-r2i9.onrender.com)
+
+The hosted application operates in read-only mode
+using fictional business data. Full order creation,
+inventory updates and order lifecycle operations
+are available when running the application locally.
+
+Note: The application is hosted on Render's free
+tier and may take a minute to load after inactivity.
+
+## Testing and Validation
+
+- 7 automated tests passed using Python unittest.
+- Manually validated order creation, insufficient
+  stock handling, inventory deduction, order
+  cancellation and stock restoration.
+- Verified public read-only protection for
+  product creation.
